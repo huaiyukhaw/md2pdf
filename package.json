@@ -4,7 +4,7 @@
   "description": "Compile Markdown files to PDF using a local Chrome/Edge install — no Puppeteer download required.",
   "type": "module",
   "bin": {
-    "md2pdf": "./bin/md2pdf.mjs"
+    "md2pdf": "bin/md2pdf.mjs"
   },
   "files": [
     "bin"
